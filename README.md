@@ -26,6 +26,11 @@ The Lean project uses Lean 4.33.1 and a pinned mathlib revision. Run `lake exe c
 - For the actual transition matrix, the normalized trace is at most $3^{-m/3}$ for $1\le k\le m/3$. This theorem requires no assumptions on the matrix. [Short-return theorem for the graph](Overlap/SharpTransition.lean)
 - Directed Hamiltonian cycles are in bijection with Euler tours starting at any specified labelled arc. [Fixed-start Euler tours](Overlap/EulerTours.lean)
 
+- Short, intermediate and long returns yield a convergent trace series for the actual overlap graph. For $m\ge3$, the normalized correction has magnitude at most $768\,3^{-m/3}\log(m+1)$. [Combined error estimate](Overlap/Correction.lean) · [Intermediate walks](Overlap/SpreadUpper.lean) · [Mixing](Overlap/Mixing.lean)
+- The nontrivial spectrum lies inside the complex unit disk after removing the uniform direction. The graph's own Laplacian cofactor counts rooted trees with its actual arc labels. [Spectral gap](Overlap/SpectralGap.lean) · [Rooted cofactors](Overlap/Cofactor.lean)
+
+- The last-exit construction and its inverse prove the BEST count $H_{m+1}=\tau_m(m!)^{m!}$ for this graph. A separate theorem proves the logarithmic determinant trace series for complex matrices whose eigenvalues lie inside the unit disk, including matrices without an eigenbasis. [BEST formula](Overlap/Best.lean) · [Determinant trace series](Overlap/SpectralTrace.lean)
+
 ## Provenance
 
 Published by [@thesky1231](https://github.com/thesky1231) with OpenAI Codex assistance in developing the proof, writing the exposition, formalizing lemmas, and performing computational checks. The research note has not undergone external peer review.

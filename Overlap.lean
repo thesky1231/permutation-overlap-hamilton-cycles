@@ -6,3 +6,11 @@ import Overlap.Spread
 import Overlap.MatrixTree
 import Overlap.SharpTransition
 import Overlap.EulerTours
+import Overlap.Cofactor
+import Overlap.SpreadUpper
+import Overlap.Mixing
+import Overlap.Tail
+import Overlap.Correction
+import Overlap.SpectralGap
+import Overlap.Best
+import Overlap.SpectralTrace
