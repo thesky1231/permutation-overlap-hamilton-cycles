@@ -14,3 +14,4 @@ import Overlap.Correction
 import Overlap.SpectralGap
 import Overlap.Best
 import Overlap.SpectralTrace
+import Overlap.Enumeration

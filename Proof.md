@@ -10,6 +10,8 @@ $$
 
 In particular $H_n^{1/M}/n!\to1$. The estimate controls the logarithm per vertex. Its error term can grow in absolute value. Realizability over a restricted alphabet is a separate enumeration problem.
 
+The Lean development also gives an explicit bound valid for every $n\ge4$. The magnitude of the error in the displayed logarithmic formula is at most $768 M3^{-(n-1)/3}\log n$. The finite bound and the limit are checked end to end. [Lean proof](Overlap/Enumeration.lean)
+
 ## Exact enumeration
 
 Write $m=n-1$. For a tuple of distinct numbers, its pattern is the permutation of its entries’ ranks. Let $D_n$ have the $M$ patterns of length $m$ as vertices, with a distinct arc for each pattern of length $n$. The arc runs from its prefix pattern to its suffix pattern. Keep loops and distinguish parallel arcs. There are $n$ outgoing arcs at each vertex, one for each possible rank of the appended number, and $n$ incoming arcs, one for each possible rank of the prepended number.
